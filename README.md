@@ -60,7 +60,7 @@ Interactive AI-powered chatbot designed to help candidates prepare for technical
 <div align="center">
 
 **Languages**  
-<img src="https://skillicons.dev/icons?i=js,ts,py,cpp,java" />
+<img src="https://skillicons.dev/icons?i=js,ts,java" />
 
 **Frontend**  
 <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
